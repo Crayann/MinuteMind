@@ -1,0 +1,1 @@
+{"config": {"encoding": "LINEAR16", "sampleRateHertz": 44100, "languageCode": "en-US"}, "audio": {"uri": "gs://audioholdingbucket/output.wav"}}
